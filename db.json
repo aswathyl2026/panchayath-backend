@@ -1,0 +1,52 @@
+{
+  "users": [
+    {
+      "id": "",
+      "name": "admin",
+      "userid": "admin",
+      "password": "admin"
+    },
+    {
+      "name": "Aswathy",
+      "userid": "aswathy@1996",
+      "password": "Aswathy@1",
+      "id": "kkawjKxB9Gs"
+    }
+  ],
+  "complaints": [
+    {
+      "title": "Water Related",
+      "status": "in progress",
+      "description": "water pipe has broken near temple road",
+      "location": "https://www.google.com/maps?q=9.188957000000002,76.451942",
+      "userid": "aswathy@1996",
+      "image": "https://res.cloudinary.com/dfvc0zyxb/image/upload/v1774277548/zooqyegeerybv6cb6t14.jpg",
+      "remark": "assigned personnel has arrived at the location",
+      "time": "23/03/2026, 20:22:38",
+      "id": "EfrRCkhVT8s"
+    },
+    {
+      "title": "Waste Disposal Related",
+      "status": "pending",
+      "description": "waste is disposed in public road",
+      "location": "https://www.google.com/maps?q=9.2112,76.5621",
+      "userid": "aswathy@1996",
+      "image": "https://res.cloudinary.com/dfvc0zyxb/image/upload/v1774277878/nc7mfvftktlqjihkci7t.jpg",
+      "remark": "",
+      "time": "23/03/2026, 20:28:01",
+      "id": "L2u94gQUCc0"
+    },
+    {
+      "title": "Electricity Related",
+      "status": "pending",
+      "description": "a big tree is fall on the electric post",
+      "location": "https://www.google.com/maps?q=9.188957000000002,76.451942",
+      "userid": "aswathy@1996",
+      "image": "https://res.cloudinary.com/dfvc0zyxb/image/upload/v1774277957/feezahsmixnp3rjhlng7.jpg",
+      "remark": "",
+      "time": "23/03/2026, 20:29:18",
+      "id": "7sJPmyfF6Ds"
+    }
+  ]
+  
+}
